@@ -18,6 +18,7 @@ import { useSiteSettings } from "@/components/providers/SiteSettingsProvider";
 export function Hero() {
   const t = useTranslations("hero");
   const tCal = useTranslations("calendar");
+  const tc = useTranslations("communities");
   const { ticketsAvailable, ticketsSoldOut, cfpOpen, eventEnded } = useSiteSettings();
 
   // Entrance stagger in CSS (`.rise`), not JS: it starts on first paint of the
@@ -147,6 +148,15 @@ export function Hero() {
                   </Button>
                 ))}
               </div>
+              <a
+                href={siteConfig.archiveUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-4 inline-flex w-fit items-center gap-1 text-sm font-medium text-gdg-blue underline-offset-4 hover:underline"
+              >
+                {tc("archiveLink")}
+                <ArrowUpRight aria-hidden className="size-4" />
+              </a>
             </div>
           ) : (
             <>

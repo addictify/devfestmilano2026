@@ -128,6 +128,7 @@ export function eventJsonLd(locale: string, ticketsAvailable: boolean, ticketsSo
         }
       : {}),
     url: `${siteConfig.url}/${locale}`,
+    sameAs: [siteConfig.archiveUrl, siteConfig.gdgEventUrl],
   };
 }
 

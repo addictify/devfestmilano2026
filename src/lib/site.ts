@@ -58,6 +58,14 @@ export const siteConfig = {
    *  ticket CTAs are hidden. */
   eventEnded: true,
 
+  /** This edition on the GDG Cloud Milano community site: every session
+   *  (each with a `#title-slug` anchor) plus the community's numbers. */
+  archiveUrl: "https://gdgcloudmilano.it/devfest/2026/",
+  /** Official GDG (Bevy) event page. Not `ticketsUrl`: that one can be
+   *  overridden by env, this is the canonical identity used in JSON-LD. */
+  gdgEventUrl:
+    "https://gdg.community.dev/events/details/google-gdg-cloud-milano-presents-devfest-milano-2026/cohost-gdg-cloud-milano/",
+
   /** Last edition (2025) in numbers — social proof while the CFP is open. */
   lastEdition: {
     year: 2025,

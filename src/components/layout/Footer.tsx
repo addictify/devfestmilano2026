@@ -42,6 +42,7 @@ function channelsFor(community: FooterCommunity) {
 export function Footer() {
   const t = useTranslations("footer");
   const nav = useTranslations("nav");
+  const tc = useTranslations("communities");
   const year = new Date().getFullYear();
 
   return (
@@ -102,6 +103,15 @@ export function Footer() {
                 </div>
               </div>
             ))}
+            <a
+              href={siteConfig.archiveUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group flex w-fit items-center gap-1 text-sm text-foreground/80 transition-colors hover:text-gdg-blue"
+            >
+              {tc("archiveLink")}
+              <ArrowUpRight className="size-3.5 opacity-0 transition-opacity group-hover:opacity-100" />
+            </a>
           </nav>
 
           <FooterTickets />

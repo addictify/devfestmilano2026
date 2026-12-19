@@ -9,6 +9,7 @@ import { PageHeader } from "@/components/common/PageHeader";
 import { MotionReveal } from "@/components/common/MotionReveal";
 import { CommunityCard } from "@/components/common/CommunityCard";
 import { PastEventsGrid } from "@/components/common/PastEventsGrid";
+import { ArrowUpRight } from "lucide-react";
 
 export const revalidate = 3600;
 
@@ -66,6 +67,18 @@ export default async function CommunitiesPage({
             <h2 className="eyebrow text-muted-foreground">{tc("pastTitle")}</h2>
           </MotionReveal>
           <PastEventsGrid />
+
+          <MotionReveal className="mt-8">
+            <a
+              href={siteConfig.archiveUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex w-fit items-center gap-1 font-medium text-gdg-blue underline-offset-4 hover:underline"
+            >
+              {tc("archiveLink")}
+              <ArrowUpRight aria-hidden className="size-4" />
+            </a>
+          </MotionReveal>
         </Container>
       </section>
     </>
