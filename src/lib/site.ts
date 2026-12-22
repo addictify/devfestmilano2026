@@ -53,7 +53,7 @@ export const siteConfig = {
    *  header link, 404 the /play pages and refuse checkpoint scans. */
   questEnabled: true,
 
-  /** The event is over: the home page thanks attendees and points to the
+  /** The event is over: the home page thanks everyone and points to the
    *  communities; calendar buttons, notification prompts, the countdown and
    *  ticket CTAs are hidden. */
   eventEnded: true,
@@ -66,10 +66,11 @@ export const siteConfig = {
   gdgEventUrl:
     "https://gdg.community.dev/events/details/google-gdg-cloud-milano-presents-devfest-milano-2026/cohost-gdg-cloud-milano/",
 
-  /** Last edition (2025) in numbers — social proof while the CFP is open. */
+  /** Last edition (2025) in numbers — social proof while the CFP is open.
+   *  No headcount on purpose: the site shows registrations only, never
+   *  attendance, and there is no verified registration figure for 2025. */
   lastEdition: {
     year: 2025,
-    attendees: "300",
     speakers: "20+",
     sessions: "20+",
     tracks: "3",

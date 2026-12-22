@@ -14,7 +14,7 @@ export function WhatToExpect() {
     { value: s("talksValue"), label: s("talks") },
     { value: s("tracksValue"), label: s("tracks") },
     { value: s("speakersValue"), label: s("speakers") },
-    { value: s("attendeesValue"), label: s("attendees") },
+    { value: s("registrationsValue"), label: s("registrations") },
   ];
 
   const cards = [

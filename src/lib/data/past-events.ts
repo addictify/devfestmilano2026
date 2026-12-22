@@ -27,8 +27,8 @@ export const pastEvents: PastEvent[] = [
     label: "2024",
     title: { it: "DevFest Milano 2024", en: "DevFest Milano 2024" },
     description: {
-      it: "Una giornata di talk e workshop su AI, Cloud, Mobile e Web con centinaia di developer da tutta Italia.",
-      en: "A full day of talks and workshops on AI, Cloud, Mobile and Web with hundreds of developers from across Italy.",
+      it: "Una giornata di talk e workshop su AI, Cloud, Mobile e Web per developer da tutta Italia.",
+      en: "A full day of talks and workshops on AI, Cloud, Mobile and Web for developers from across Italy.",
     },
     color: "yellow",
   },

@@ -24,7 +24,7 @@
   },
   "hero": {
     "endedEyebrow": "Grazie, Milano!",
-    "endedTitle": "Siamo stati più di 250",
+    "endedTitle": "462 iscritti",
     "endedBody": "È stato fantastico avervi a DevFest Milano 2026: grazie a chi è venuto, a speaker, sponsor e volontari. Ci rivediamo il prossimo anno!",
     "endedFollow": "Per le novità sulla prossima edizione segui le due community:",
     "panelEnded": "Alla prossima",
@@ -62,14 +62,14 @@
   "stats": {
     "title": "Cosa ti aspetta",
     "lead": "Una giornata densa, pensata per imparare e connettersi.",
-    "talks": "Talk",
-    "talksValue": "40+",
+    "talks": "Sessioni",
+    "talksValue": "26",
     "tracks": "Track in parallelo",
     "tracksValue": "4",
     "speakers": "Speaker",
-    "speakersValue": "50+",
-    "attendees": "Partecipanti",
-    "attendeesValue": "300+"
+    "speakersValue": "28",
+    "registrations": "Iscritti",
+    "registrationsValue": "462"
   },
   "expect": {
     "title": "Perché partecipare",
@@ -115,7 +115,6 @@
     "eyebrowClosed": "Selezione talk in corso",
     "title": "Chi salirà sul palco",
     "lead": "Gli speaker verranno annunciati dopo la selezione dei talk. Aspettati Googler, Google Developer Experts e professionisti del settore da tutto il mondo.",
-    "statAttendees": "Partecipanti",
     "statSpeakers": "Speaker",
     "statSessions": "Sessioni",
     "statTracks": "Tracce",
@@ -209,7 +208,9 @@
       {
         "q": "Avrò un attestato di partecipazione?",
         "a": "I dettagli su attestati e badge digitali verranno comunicati agli iscritti via email."
-      }
+      },
+      { "q": "C'è un codice di condotta?", "a": "Sì. Valgono il codice di condotta di DevFest Milano e i GDG Event Participation Terms (https://gdg.community.dev/participation-terms/). Per segnalazioni scrivi a conduct@gdgmilano.it o a info+segnalazione@gdgcloudmilano.it." },
+      { "q": "C'è un limite di età?", "a": "No, non c'è un limite di età." }
     ]
   },
   "footer": {

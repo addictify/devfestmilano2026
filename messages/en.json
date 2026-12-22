@@ -24,8 +24,8 @@
   },
   "hero": {
     "endedEyebrow": "Thank you, Milan!",
-    "endedTitle": "250+ of you showed up",
-    "endedBody": "It was fantastic having you at DevFest Milano 2026: thank you to every attendee, speaker, sponsor and volunteer. See you next year!",
+    "endedTitle": "462 registrations",
+    "endedBody": "It was fantastic having you at DevFest Milano 2026: thank you to everyone who joined us, and to our speakers, sponsors and volunteers. See you next year!",
     "endedFollow": "For news about the next edition, follow the two communities:",
     "panelEnded": "See you next time",
     "eyebrow": "GDG Cloud Milano & GDG Milano present",
@@ -62,14 +62,14 @@
   "stats": {
     "title": "What to expect",
     "lead": "A packed day designed for learning and connecting.",
-    "talks": "Talks",
-    "talksValue": "40+",
+    "talks": "Sessions",
+    "talksValue": "26",
     "tracks": "Parallel tracks",
     "tracksValue": "4",
     "speakers": "Speakers",
-    "speakersValue": "50+",
-    "attendees": "Attendees",
-    "attendeesValue": "300+"
+    "speakersValue": "28",
+    "registrations": "Registrations",
+    "registrationsValue": "462"
   },
   "expect": {
     "title": "Why attend",
@@ -115,7 +115,6 @@
     "eyebrowClosed": "Talk selection in progress",
     "title": "Who'll be on stage",
     "lead": "Speakers will be announced after talk selection. Expect Googlers, Google Developer Experts and industry professionals from around the world.",
-    "statAttendees": "Attendees",
     "statSpeakers": "Speakers",
     "statSessions": "Sessions",
     "statTracks": "Tracks",
@@ -209,7 +208,9 @@
       {
         "q": "Will I get a certificate of attendance?",
         "a": "Details on certificates and digital badges will be shared with registrants by email."
-      }
+      },
+      { "q": "Is there a code of conduct?", "a": "Yes. The DevFest Milano code of conduct and the GDG Event Participation Terms (https://gdg.community.dev/participation-terms/) apply. To report a problem, write to conduct@gdgmilano.it or info+segnalazione@gdgcloudmilano.it." },
+      { "q": "Is there an age limit?", "a": "No, there is no age limit." }
     ]
   },
   "footer": {

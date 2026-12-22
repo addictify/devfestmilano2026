@@ -21,7 +21,6 @@ export function SpeakerTypesContent({ cfpOpen }: { cfpOpen: boolean }) {
   const le = siteConfig.lastEdition;
 
   const stats = [
-    { value: le.attendees, label: t("statAttendees") },
     { value: le.speakers, label: t("statSpeakers") },
     { value: le.sessions, label: t("statSessions") },
     { value: le.tracks, label: t("statTracks") },
@@ -64,7 +63,7 @@ export function SpeakerTypesContent({ cfpOpen }: { cfpOpen: boolean }) {
         <p className="mb-4 text-center text-sm font-semibold text-muted-foreground">
           {t("lastEditionNote", { year: le.year })}
         </p>
-        <div className="grid auto-rows-fr grid-cols-2 gap-px overflow-hidden rounded-card border border-border bg-border lg:grid-cols-4">
+        <div className="grid auto-rows-fr grid-cols-3 gap-px overflow-hidden rounded-card border border-border bg-border">
           {stats.map((s, i) => (
             <div key={s.label} className="flex flex-col gap-1 bg-card p-6">
               <span

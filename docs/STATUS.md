@@ -49,7 +49,7 @@ brackets logo (SVG, year-free) + favicon from the 2025 site.
 Real content in place: team (Davide Tresoldi, Daniele Bonaldo · GDE, Manuel
 Caldarese, Lorenzo De Francesco, Matteo Rocco — with photos mirrored into
 Storage), sponsors (Google, Datwave, Randstad Box, Bizzynow),
-venue, 2025 numbers (300 attendees · 20+ speakers · 20+ sessions · 3 tracks).
+venue, 2025 numbers (20+ speakers · 20+ sessions · 3 tracks).
 
 ### ✅ Batch 1 (2026-06-27)
 - **Add-to-calendar:** pure `src/lib/calendar.ts` (RFC 5545 ICS + Google

@@ -32,7 +32,7 @@ product
 The official website for **DevFest Milano 2026**, co-organized by GDG Cloud
 Milano and GDG Milano. While the CFP is open there's no confirmed lineup, so the
 site's job is to **build anticipation and convert intent**: sell the event on its
-2025 track record (300 attendees, 20+ speakers, 20+ sessions, 3 tracks), drive
+2025 track record (20+ speakers, 20+ sessions, 3 tracks), drive
 CFP submissions, surface sponsors, and capture ticket interest until Bevy opens.
 Feature flags (`ticketsAvailable`, `speakersPublished`, `schedulePublished` in
 `src/lib/site.ts`) gate the UI so the same codebase flips into a full speaker
