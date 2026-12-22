@@ -113,6 +113,8 @@ export function eventJsonLd(locale: string, ticketsAvailable: boolean, ticketsSo
     image: [`${siteConfig.url}/${locale}/opengraph-image`],
     organizer: siteConfig.communities.map((c) => ({
       "@type": "Organization",
+      // Same identifier as on the community site, so both describe one organization.
+      ...(c.id === "gdg-cloud-milano" ? { "@id": "https://gdgcloudmilano.it/#organization" } : {}),
       name: c.name,
       url: c.url,
     })),

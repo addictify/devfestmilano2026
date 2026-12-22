@@ -40,8 +40,8 @@ export const codeOfConduct: {
       en: "Reporting",
     },
     body: {
-      it: "Se subisci o assisti a un comportamento inaccettabile, o hai qualsiasi altra preoccupazione, contatta un membro dello staff identificabile dal badge, o scrivi a conduct@gdgmilano.it. Tutte le segnalazioni saranno trattate con riservatezza.",
-      en: "If you experience or witness unacceptable behavior, or have any other concerns, please contact a staff member identifiable by their badge, or write to conduct@gdgmilano.it. All reports will be handled with discretion.",
+      it: "Se subisci o assisti a un comportamento inaccettabile, o hai qualsiasi altra preoccupazione, contatta un membro dello staff identificabile dal badge, o scrivi a conduct@gdgmilano.it o a info+segnalazione@gdgcloudmilano.it. Tutte le segnalazioni saranno trattate con riservatezza.",
+      en: "If you experience or witness unacceptable behavior, or have any other concerns, please contact a staff member identifiable by their badge, or write to conduct@gdgmilano.it or info+segnalazione@gdgcloudmilano.it. All reports will be handled with discretion.",
     },
   },
   {
@@ -52,6 +52,16 @@ export const codeOfConduct: {
     body: {
       it: "Chi adotta comportamenti inaccettabili può essere allontanato dall'evento senza rimborso, a discrezione degli organizzatori. Questo codice si applica a tutti gli spazi dell'evento, online e offline.",
       en: "Anyone engaging in unacceptable behavior may be expelled from the event without a refund, at the organizers' discretion. This code applies to all event spaces, both online and offline.",
+    },
+  },
+  {
+    heading: {
+      it: "Termini di partecipazione GDG",
+      en: "GDG participation terms",
+    },
+    body: {
+      it: "Vale anche il regolamento GDG Event Participation Terms (https://gdg.community.dev/participation-terms/): eventi cordiali, sicuri, di supporto e senza molestie. Un comportamento inaccettabile non è tollerato e può portare all'esclusione dal GDG e al divieto di partecipare a eventi futuri.",
+      en: "The GDG Event Participation Terms (https://gdg.community.dev/participation-terms/) also apply: events stay friendly, safe, supportive and harassment-free. Unacceptable behavior is not tolerated and can lead to removal from the GDG and a ban from future events.",
     },
   },
 ];
